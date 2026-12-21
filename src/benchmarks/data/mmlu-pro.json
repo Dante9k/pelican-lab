@@ -1,0 +1,224 @@
+{
+  "split": "validation",
+  "source": "https://datasets-server.huggingface.co/rows?dataset=TIGER-Lab%2FMMLU-Pro&config=default&split=validation&offset=0&length=70",
+  "cases": [
+    {
+      "questionId": 20,
+      "options": [
+        "They possess an exoskeleton composed primarily of peptidoglycan.",
+        "They possess an open circulatory system with a dorsal heart.",
+        "They are members of a biologically unsuccessful phylum incapable of exploiting diverse habitats and nutrition sources.",
+        "They lack paired, jointed appendages.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "category": "biology",
+      "id": "mmlu-pro-validation-20",
+      "answer": "B",
+      "question": "Which of the following represents an accurate statement concerning arthropods?"
+    },
+    {
+      "questionId": 21,
+      "options": [
+        "19/400",
+        "1/400",
+        "40/400",
+        "38/400",
+        "2/400",
+        "1/200",
+        "20/400",
+        "50/400",
+        "N/A",
+        "N/A"
+      ],
+      "category": "biology",
+      "id": "mmlu-pro-validation-21",
+      "answer": "D",
+      "question": "In a given population, 1 out of every 400 people has a cancer caused by a completely recessive allele, b. Assuming the population is in Hardy-Weinberg equilibrium, which of the following is the expected proportion of individuals who carry the b allele but are not expected to develop the cancer?"
+    },
+    {
+      "questionId": 15,
+      "options": [
+        "Boycotts, Buyalls, Blockchain technology, Increased Sales",
+        "Buycotts, Boycotts, Digital technology, Decreased Sales",
+        "Boycotts, Buycotts, Digital technology, Decreased Sales",
+        "Buycotts, Boycotts, Blockchain technology, Charitable donations",
+        "Boycotts, Buyalls, Blockchain technology, Charitable donations",
+        "Boycotts, Buycotts, Digital technology, Increased Sales",
+        "Buycotts, Boycotts, Digital technology, Increased Sales",
+        "Boycotts, Buycotts, Physical technology, Increased Sales",
+        "Buycotts, Buyalls, Blockchain technology, Charitable donations",
+        "Boycotts, Buycotts, Blockchain technology, Decreased Sales"
+      ],
+      "category": "business",
+      "id": "mmlu-pro-validation-15",
+      "answer": "F",
+      "question": "In contrast to _______, _______ aim to reward favourable behaviour by companies. The success of such campaigns have been heightened through the use of ___________, which allow campaigns to facilitate the company in achieving _________ ."
+    },
+    {
+      "questionId": 16,
+      "options": [
+        "Operational management",
+        "Corporate governance",
+        "Environmental management",
+        "Business ethics management",
+        "Sustainability",
+        "Stakeholder management",
+        "Social marketing",
+        "Human resource management",
+        "N/A",
+        "N/A"
+      ],
+      "category": "business",
+      "id": "mmlu-pro-validation-16",
+      "answer": "D",
+      "question": "_______ is the direct attempt to formally or informally manage ethical issues or problems, through specific policies, practices and programmes."
+    },
+    {
+      "questionId": 35,
+      "options": [
+        "Never occur",
+        "Persist indefinitely",
+        "Cause a permanent change in the trend",
+        "Grow exponentially",
+        "Only affect the next period",
+        "Eventually die away",
+        "Cause the process to become non-stationary",
+        "Immediately disappear",
+        "Lead to a cyclical pattern",
+        "Be balanced out by subsequent shocks"
+      ],
+      "category": "economics",
+      "id": "mmlu-pro-validation-35",
+      "answer": "F",
+      "question": "For a stationary autoregressive process, shocks will"
+    },
+    {
+      "questionId": 36,
+      "options": ["0.45", "0.2", "0.4", "0.1", "0.3", "0.55", "0.25", "0.33", "0.6", "0.5"],
+      "category": "economics",
+      "id": "mmlu-pro-validation-36",
+      "answer": "H",
+      "question": "Consider the following AR(1) model with the disturbances having zero mean and unit variance\nyt = 0.2 + 0.4 yt-1 + ut\nThe (unconditional) mean of y will be given by"
+    },
+    {
+      "questionId": 55,
+      "options": [
+        "Communist",
+        "Anarchist",
+        "Feminist",
+        "Fascist",
+        "Imperialist",
+        "Nationalist",
+        "Enlightenment",
+        "Existentialist",
+        "N/A",
+        "N/A"
+      ],
+      "category": "history",
+      "id": "mmlu-pro-validation-55",
+      "answer": "A",
+      "question": "This question refers to the following information.\nIn Russia there was nothing going on well, and [Souvarine] was in despair over the news he had received. His old companions were all turning to the politicians; the famous Nihilists who made Europe tremble-sons of village priests, of the lower middle class, of tradesmen-could not rise above the idea of national liberation, and seemed to believe that the world would be delivered-when they had killed their despot&…\n\"Foolery! They'll never get out of it with their foolery.\"\nThen, lowering his voice still more, in a few bitter words he described his old dream of fraternity. He had renounced his rank and his fortune; he had gone among workmen, only in the hope of seeing at last the foundation of a new society of labour in common. All the sous in his pockets had long gone to the urchins of the settlement; he had been as tender as a brother with the colliers, smiling at their suspicion, winning them over by his quiet workmanlike ways and his dislike of chattering. But decidedly the fusion had not taken place.\nHis voice changed, his eyes grew bright, he fixed them on étienne, directly addressing him:\n\"Now, do you understand that? These hatworkers at Marseilles who have won the great lottery prize of a hundred thousand francs have gone off at once and invested it, declaring that they are going to live without doing anything! Yes, that is your idea, all of you French workmen; you want to unearth a treasure in order to devour it alone afterwards in some lazy, selfish corner. You may cry out as much as you like against the rich, you haven't got courage enough to give back to the poor the money that luck brings you. You will never be worthy of happiness as long as you own anything, and your hatred of the bourgeois proceeds solely from an angry desire to be bourgeois yourselves in their place.\"\némile Zola, French writer, Germinal, 1885\nThe passage displays the direct concern for the welfare of the working classes that was typically a part of which movement?"
+    },
+    {
+      "questionId": 56,
+      "options": [
+        "Thomas Hobbes",
+        "Jean Jacques Rousseau",
+        "Baron Montesquieu",
+        "Voltaire",
+        "Denis Diderot",
+        "Immanuel Kant",
+        "David Hume",
+        "Mary Wollstonecraft",
+        "Adam Smith",
+        "John Locke"
+      ],
+      "category": "history",
+      "id": "mmlu-pro-validation-56",
+      "answer": "C",
+      "question": "This question refers to the following information.\nThe following excerpt is from a pamphlet.\nYou will do me the justice to remember, that I have always strenuously supported the Right of every man to his own opinion, however different that opinion might be to mine. He who denies to another this right, makes a slave of himself to his present opinion, because he precludes himself the right of changing it.\nThe most formidable weapon against errors of every kind is Reason. I have never used any other, and I trust I never shall.\nThe circumstance that has now taken place in France of the total abolition of the whole national order of priesthood, and of everything appertaining to compulsive systems of religion, and compulsive articles of faith, has not only precipitated my intention, but rendered a work of this kind exceedingly necessary, lest in the general wreck of superstition, of false systems of government, and false theology, we lose sight of morality, of humanity, and of the theology that is true.\nI believe in one God, and no more; and I hope for happiness beyond this life.\nI believe in the equality of man; and I believe that religious duties consist in doing justice, loving mercy, and endeavoring to make our fellow-creatures happy.\nI do not believe in the creed professed by the Jewish church, by the Roman church, by the Greek church, by the Turkish church, by the Protestant church, nor by any church that I know of. My own mind is my own church.\nAll national institutions of churches, whether Jewish, Christian or Turkish, appear to me no other than human inventions, set up to terrify and enslave mankind, and monopolize power and profit.\nI do not mean by this declaration to condemn those who believe otherwise; they have the same right to their belief as I have to mine.\n—Thomas Paine, The Age of Reason, 1794–1795\nWhich of the following Enlightenment philosophes designed a system of checks and balances for government to avoid abuses of power?"
+    },
+    {
+      "questionId": 10,
+      "options": [
+        "1000 times more",
+        "50 times more",
+        "5000 times more",
+        "500 times more",
+        "10000 times more",
+        "20000 times more",
+        "2000 times more",
+        "100 times more",
+        "10 times more",
+        "N/A"
+      ],
+      "category": "physics",
+      "id": "mmlu-pro-validation-10",
+      "answer": "E",
+      "question": "Say the pupil of your eye has a diameter of 5 mm and you have a telescope with an aperture of 50 cm. How much more light can the telescope gather than your eye?"
+    },
+    {
+      "questionId": 11,
+      "options": [
+        "The Kuiper belt; short period comets tend to be in the plane of the solar system just like the Kuiper belt.",
+        "The asteroid belt; short period comets tend to come from random directions indicating a spherical distribution of comets called the asteroid belt.",
+        "The asteroid belt; short period comets tend to be in the plane of the solar system just like the asteroid belt.",
+        "The Oort cloud; short period comets have orbital periods similar to asteroids like Vesta and are found in the plane of the solar system just like the Oort cloud.",
+        "The Oort Cloud; short period comets tend to come from random directions indicating a spherical distribution of comets called the Oort Cloud.",
+        "The Oort cloud; short period comets tend to be in the plane of the solar system just like the Oort cloud.",
+        "The asteroid belt; short period comets have orbital periods similar to asteroids like Vesta and are found in the plane of the solar system just like the asteroid belt.",
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "category": "physics",
+      "id": "mmlu-pro-validation-11",
+      "answer": "A",
+      "question": "Where do most short-period comets come from and how do we know?"
+    },
+    {
+      "questionId": 60,
+      "options": [
+        "social",
+        "school",
+        "sociocultural",
+        "forensic",
+        "behaviorist",
+        "health",
+        "clinical",
+        "cognitive",
+        "psychoanalytic",
+        "developmental"
+      ],
+      "category": "psychology",
+      "id": "mmlu-pro-validation-60",
+      "answer": "H",
+      "question": "Pascale is interested in the processing strategies children use to learn new information. Pascale would best be classified as what type of psychologist?"
+    },
+    {
+      "questionId": 61,
+      "options": [
+        "identifying the causes and solutions of the client's presenting problems",
+        "establishing a hierarchy of authority to enable effective decision making",
+        "ensuring the consultee adheres strictly to a predetermined action plan",
+        "proposing multiple alternative solutions for the consultee to choose from",
+        "identifying the strengths and weaknesses of the consultee's current approach",
+        "presenting a single, well-defined and unambiguous course of action for the consultant to overcome skills deficits",
+        "developing a comprehensive treatment plan for the client",
+        "identifying and eliminating the causes of the consultee's difficulties in handling a problem",
+        "focusing on the consultant's personal growth and development",
+        "focusing on the relationship between the client and the consultee"
+      ],
+      "category": "psychology",
+      "id": "mmlu-pro-validation-61",
+      "answer": "H",
+      "question": "According to Caplan's model of consultee-centered case consultation, the consultant is primarily interested in"
+    }
+  ],
+  "license": "MIT (dataset card)"
+}

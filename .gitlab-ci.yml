@@ -1,0 +1,29 @@
+image: node:24-alpine
+
+stages:
+  - verify
+
+cache:
+  key:
+    files:
+      - pnpm-lock.yaml
+  paths:
+    - .pnpm-store/
+
+verify:
+  stage: verify
+  before_script:
+    - corepack enable
+    - corepack prepare pnpm@11.25.0 --activate
+    - pnpm config set store-dir .pnpm-store
+    - pnpm install --frozen-lockfile
+  script:
+    - pnpm run format:check
+    - pnpm run typecheck
+    - pnpm test
+    - pnpm run build
+  artifacts:
+    paths:
+      - dist/
+      - dist-server/
+    expire_in: 7 days

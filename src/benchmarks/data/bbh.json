@@ -1,0 +1,101 @@
+{
+  "license": "MIT",
+  "cases": [
+    {
+      "question": "False or not ( True ) and False is",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/boolean_expressions.json",
+      "id": "bbh-boolean_expressions-3",
+      "task": "boolean_expressions",
+      "index": 3,
+      "answer": "False"
+    },
+    {
+      "question": "not ( True ) or False or True is",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/boolean_expressions.json",
+      "id": "bbh-boolean_expressions-23",
+      "task": "boolean_expressions",
+      "index": 23,
+      "answer": "True"
+    },
+    {
+      "question": "False and False or not ( True ) is",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/boolean_expressions.json",
+      "id": "bbh-boolean_expressions-73",
+      "task": "boolean_expressions",
+      "index": 73,
+      "answer": "False"
+    },
+    {
+      "question": "The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are three birds: a robin, a blue jay, and a crow. The robin is to the right of the crow. The robin is to the left of the blue jay.\nOptions:\n(A) The robin is the rightmost\n(B) The blue jay is the rightmost\n(C) The crow is the rightmost",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/logical_deduction_three_objects.json",
+      "id": "bbh-logical_deduction_three_objects-3",
+      "task": "logical_deduction_three_objects",
+      "index": 3,
+      "answer": "(B)"
+    },
+    {
+      "question": "The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent within each paragraph. A fruit stand sells three fruits: apples, peaches, and mangoes. The mangoes are less expensive than the peaches. The apples are less expensive than the mangoes.\nOptions:\n(A) The apples are the cheapest\n(B) The peaches are the cheapest\n(C) The mangoes are the cheapest",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/logical_deduction_three_objects.json",
+      "id": "bbh-logical_deduction_three_objects-23",
+      "task": "logical_deduction_three_objects",
+      "index": 23,
+      "answer": "(A)"
+    },
+    {
+      "question": "The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent within each paragraph. A fruit stand sells three fruits: kiwis, loquats, and cantaloupes. The kiwis are less expensive than the loquats. The cantaloupes are less expensive than the kiwis.\nOptions:\n(A) The kiwis are the second-most expensive\n(B) The loquats are the second-most expensive\n(C) The cantaloupes are the second-most expensive",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/logical_deduction_three_objects.json",
+      "id": "bbh-logical_deduction_three_objects-73",
+      "task": "logical_deduction_three_objects",
+      "index": 73,
+      "answer": "(A)"
+    },
+    {
+      "question": "Jane scheduled 3 apointments with 5 poeple for tomorrow (Tue, 7/9/1972). What is the date one week ago from today in MM/DD/YYYY?\nOptions:\n(A) 07/09/1972\n(B) 12/01/1972\n(C) 07/01/2008\n(D) 05/13/1972\n(E) 07/01/1972\n(F) 08/12/1972",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/date_understanding.json",
+      "id": "bbh-date_understanding-3",
+      "task": "date_understanding",
+      "index": 3,
+      "answer": "(E)"
+    },
+    {
+      "question": "2015 is coming in 36 hours. What is the date one week ago from today in MM/DD/YYYY?\nOptions:\n(A) 12/22/2040\n(B) 12/23/2014\n(C) 12/22/2014\n(D) 01/05/2015\n(E) 12/22/2086\n(F) 02/06/2015",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/date_understanding.json",
+      "id": "bbh-date_understanding-23",
+      "task": "date_understanding",
+      "index": 23,
+      "answer": "(C)"
+    },
+    {
+      "question": "Jane is celebrating the last day of Jan 2012. What is the date one week from today in MM/DD/YYYY?\nOptions:\n(A) 03/16/2012\n(B) 02/01/2012\n(C) 01/31/2012\n(D) 02/06/2012\n(E) 02/07/2014\n(F) 02/07/2012",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/date_understanding.json",
+      "id": "bbh-date_understanding-73",
+      "task": "date_understanding",
+      "index": 73,
+      "answer": "(D)"
+    },
+    {
+      "question": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Lola, and Claire is dancing with Ophelia.\nThroughout the song, the dancers often trade partners. First, Alice and Bob switch partners. Then, Bob and Claire switch partners. Finally, Alice and Bob switch partners. At the end of the dance, Alice is dancing with\nOptions:\n(A) Helga\n(B) Lola\n(C) Ophelia",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/tracking_shuffled_objects_three_objects.json",
+      "id": "bbh-tracking_shuffled_objects_three_objects-3",
+      "task": "tracking_shuffled_objects_three_objects",
+      "index": 3,
+      "answer": "(C)"
+    },
+    {
+      "question": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a yellow ball, and Claire has a orange ball.\nAs the game progresses, pairs of players trade balls. First, Claire and Bob swap balls. Then, Bob and Alice swap balls. Finally, Claire and Bob swap balls. At the end of the game, Claire has the\nOptions:\n(A) purple ball\n(B) yellow ball\n(C) orange ball",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/tracking_shuffled_objects_three_objects.json",
+      "id": "bbh-tracking_shuffled_objects_three_objects-23",
+      "task": "tracking_shuffled_objects_three_objects",
+      "index": 23,
+      "answer": "(A)"
+    },
+    {
+      "question": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Moby Dick, and Claire gets The Fellowship of the Ring.\nAs the semester proceeds, they start trading around the new books. First, Alice and Bob swap books. Then, Claire and Alice swap books. Finally, Bob and Claire swap books. At the end of the semester, Alice has\nOptions:\n(A) Frankenstein\n(B) Moby Dick\n(C) The Fellowship of the Ring",
+      "source": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/tracking_shuffled_objects_three_objects.json",
+      "id": "bbh-tracking_shuffled_objects_three_objects-73",
+      "task": "tracking_shuffled_objects_three_objects",
+      "index": 73,
+      "answer": "(C)"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+services:
+  pelican-lab:
+    build: .
+    ports:
+      - '127.0.0.1:8787:8787'
+    environment:
+      APP_ACCESS_TOKEN: ${APP_ACCESS_TOKEN:?Set an access token of at least 16 characters in .env}
+      UPSTREAM_ALLOWLIST: ${UPSTREAM_ALLOWLIST:-}
+      ALLOW_PRIVATE_NETWORK: ${ALLOW_PRIVATE_NETWORK:-false}
+      MAX_CONCURRENT: ${MAX_CONCURRENT:-12}
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

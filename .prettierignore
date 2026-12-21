@@ -1,0 +1,8 @@
+node_modules
+.pnpm-store
+dist
+dist-server
+coverage
+pnpm-lock.yaml
+.local
+licenses
