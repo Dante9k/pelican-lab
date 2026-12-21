@@ -175,6 +175,10 @@ git push -u origin main
 
 `.env`、认证配置、私钥、数据库、本地截图与测试脚本、导出报告、依赖目录、缓存与构建产物均已从 Git 和 Docker 构建上下文排除。`.env.example` 只包含通用配置和空密钥字段。不要把真实 API Key 写入源码；测试文件内的凭据都是明确标注的虚构值。不要将包含真实服务地址或模型输出的报告提交到仓库。
 
+## 开源许可
+
+Pelican Lab 的原创应用代码和素材采用 [MIT License](./LICENSE)，版权归 Dante9k 所有。第三方评测数据与依赖保留各自的许可证和署名；数据来源、适用许可和引用说明见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) 及 `licenses/` 目录。
+
 ## 参考
 
 - [Simon Willison 的鹈鹕测试](https://simonwillison.net/tags/pelican-riding-a-bicycle/)
